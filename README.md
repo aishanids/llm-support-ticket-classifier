@@ -25,15 +25,29 @@ The prompt assigns **96 hours** to minor issues. The model chose **72 hours**, t
 
 ## Results from the saved run
 
-| Initial category | Tickets | Share |
-| --- | ---: | ---: |
-| Technical issues | 12 | 57.1% |
-| Data recovery | 6 | 28.6% |
-| Hardware issues | 3 | 14.3% |
+The first prompt classified **12 of 21 tickets** as technical issues. That’s twice the number classified as data recovery.
 
-The final prompt assigned **5 critical**, **2 major**, **6 moderate**, and **8 minor** ratings. These counts describe the model's predictions. The dataset has no human-verified labels for measuring accuracy.
+![First prompt, 21 tickets. Technical issues 12 (57.1%), Data recovery 6 (28.6%), Hardware issues 3 (14.3%).](images/ticket-categories.svg)
 
-The notebook keeps the first prompt's `Category` and the final prompt's `category` in separate columns. They can disagree. For example, a laptop that would not start (`ST2023-007`) moved from technical issues to hardware issues. The table above uses the first pass, matching the notebook's summary.
+The final prompt rated **7 of 21 tickets** as critical or major. Of the five critical tickets, four had initially been classified as technical issues and one as data recovery.
+
+![Final prompt, 21 tickets. Critical 5 (23.8%), Major 2 (9.5%), Moderate 6 (28.6%), Minor 8 (38.1%).](images/ticket-severity.svg)
+
+<details>
+<summary>View the counts by category and severity</summary>
+
+| First prompt category | Critical | Major | Moderate | Minor | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Technical issues | 4 | 0 | 2 | 6 | 12 |
+| Data recovery | 1 | 0 | 3 | 2 | 6 |
+| Hardware issues | 0 | 2 | 1 | 0 | 3 |
+| **Total** | **5** | **2** | **6** | **8** | **21** |
+
+</details>
+
+The notebook keeps the first prompt’s `Category` and the final prompt’s `category` in separate columns. They can disagree. For example, a laptop that would not start (`ST2023-007`) moved from technical issues to hardware issues. The category chart and table use the first pass, matching the notebook’s summary.
+
+These figures describe the model’s predictions. The dataset has no human-verified labels for measuring accuracy.
 
 ## How it works
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 325" width="800" height="325" role="img" aria-labelledby="title desc">
+  <title id="title">Severity levels · Final prompt</title>
+  <desc id="desc">Final prompt, 21 tickets. Critical 5 (23.8%), Major 2 (9.5%), Moderate 6 (28.6%), Minor 8 (38.1%).</desc>
+  <rect width="800" height="325" rx="16" fill="#f6f8f7"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#183a34">
+    <text x="28" y="42" font-size="25" font-weight="700">Severity levels</text>
+    <text x="772" y="41" text-anchor="end" fill="#405a55" font-size="17">Final prompt · 21 tickets</text>
+    <path d="M28 62H772" stroke="#cad8d4"/>
+    <path d="M204 100V303" stroke="#cedbd7"/>
+    <text x="204" y="89" fill="#48615c" text-anchor="middle" font-size="16">0</text>
+    <path d="M306 100V303" stroke="#cedbd7"/>
+    <text x="306" y="89" fill="#48615c" text-anchor="middle" font-size="16">3</text>
+    <path d="M408 100V303" stroke="#cedbd7"/>
+    <text x="408" y="89" fill="#48615c" text-anchor="middle" font-size="16">6</text>
+    <path d="M510 100V303" stroke="#cedbd7"/>
+    <text x="510" y="89" fill="#48615c" text-anchor="middle" font-size="16">9</text>
+    <path d="M612 100V303" stroke="#cedbd7"/>
+    <text x="612" y="89" fill="#48615c" text-anchor="middle" font-size="16">12</text>
+    <text x="687" y="89" font-size="16" fill="#48615c" text-anchor="end">Count</text>
+    <text x="772" y="89" font-size="16" fill="#48615c" text-anchor="end">Share</text>
+    <g transform="translate(0 126)" font-size="19">
+      <text x="28" y="6">Critical</text>
+      <rect x="204" y="-13" width="170" height="26" rx="3" fill="#a72e43"/>
+      <text x="687" y="6" font-weight="700" text-anchor="end">5</text>
+      <text x="772" y="6" text-anchor="end">23.8%</text>
+    </g>
+    <g transform="translate(0 176)" font-size="19">
+      <text x="28" y="6">Major</text>
+      <rect x="204" y="-13" width="68" height="26" rx="3" fill="#cd562b"/>
+      <text x="687" y="6" font-weight="700" text-anchor="end">2</text>
+      <text x="772" y="6" text-anchor="end">9.5%</text>
+    </g>
+    <g transform="translate(0 226)" font-size="19">
+      <text x="28" y="6">Moderate</text>
+      <rect x="204" y="-13" width="204" height="26" rx="3" fill="#ce8a24"/>
+      <text x="687" y="6" font-weight="700" text-anchor="end">6</text>
+      <text x="772" y="6" text-anchor="end">28.6%</text>
+    </g>
+    <g transform="translate(0 276)" font-size="19">
+      <text x="28" y="6">Minor</text>
+      <rect x="204" y="-13" width="272" height="26" rx="3" fill="#35757d"/>
+      <text x="687" y="6" font-weight="700" text-anchor="end">8</text>
+      <text x="772" y="6" text-anchor="end">38.1%</text>
+    </g>
+  </g>
+</svg>

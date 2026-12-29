@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 275" width="800" height="275" role="img" aria-labelledby="title desc">
+  <title id="title">Ticket categories · First prompt</title>
+  <desc id="desc">First prompt, 21 tickets. Technical issues 12 (57.1%), Data recovery 6 (28.6%), Hardware issues 3 (14.3%).</desc>
+  <rect width="800" height="275" rx="16" fill="#f6f8f7"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#183a34">
+    <text x="28" y="42" font-size="25" font-weight="700">Ticket categories</text>
+    <text x="772" y="41" text-anchor="end" fill="#405a55" font-size="17">First prompt · 21 tickets</text>
+    <path d="M28 62H772" stroke="#cad8d4"/>
+    <path d="M204 100V253" stroke="#cedbd7"/>
+    <text x="204" y="89" fill="#48615c" text-anchor="middle" font-size="16">0</text>
+    <path d="M306 100V253" stroke="#cedbd7"/>
+    <text x="306" y="89" fill="#48615c" text-anchor="middle" font-size="16">3</text>
+    <path d="M408 100V253" stroke="#cedbd7"/>
+    <text x="408" y="89" fill="#48615c" text-anchor="middle" font-size="16">6</text>
+    <path d="M510 100V253" stroke="#cedbd7"/>
+    <text x="510" y="89" fill="#48615c" text-anchor="middle" font-size="16">9</text>
+    <path d="M612 100V253" stroke="#cedbd7"/>
+    <text x="612" y="89" fill="#48615c" text-anchor="middle" font-size="16">12</text>
+    <text x="687" y="89" font-size="16" fill="#48615c" text-anchor="end">Count</text>
+    <text x="772" y="89" font-size="16" fill="#48615c" text-anchor="end">Share</text>
+    <g transform="translate(0 126)" font-size="19">
+      <text x="28" y="6">Technical issues</text>
+      <rect x="204" y="-13" width="408" height="26" rx="3" fill="#125746"/>
+      <text x="687" y="6" font-weight="700" text-anchor="end">12</text>
+      <text x="772" y="6" text-anchor="end">57.1%</text>
+    </g>
+    <g transform="translate(0 176)" font-size="19">
+      <text x="28" y="6">Data recovery</text>
+      <rect x="204" y="-13" width="204" height="26" rx="3" fill="#187661"/>
+      <text x="687" y="6" font-weight="700" text-anchor="end">6</text>
+      <text x="772" y="6" text-anchor="end">28.6%</text>
+    </g>
+    <g transform="translate(0 226)" font-size="19">
+      <text x="28" y="6">Hardware issues</text>
+      <rect x="204" y="-13" width="102" height="26" rx="3" fill="#339681"/>
+      <text x="687" y="6" font-weight="700" text-anchor="end">3</text>
+      <text x="772" y="6" text-anchor="end">14.3%</text>
+    </g>
+  </g>
+</svg>
