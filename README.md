@@ -4,6 +4,12 @@ How much of a support ticket can a language model triage from the customer's mes
 
 [Explore the notebook and saved outputs](FINAL_NLP_Project_Learner_Notebook.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/aishanids/llm-support-ticket-classifier/blob/main/FINAL_NLP_Project_Learner_Notebook.ipynb)
 
+## Sample predictions
+
+![Five predictions from the final prompt with categories, tags, severity, ETA, and draft replies. Row 3 shows a minor Wi-Fi issue with a 72-hour ETA.](https://github.com/user-attachments/assets/a7da9fed-8c05-499e-9829-4aa8d3205616)
+
+The fourth row shows where the model’s suggested response window conflicts with the prompt. The draft replies are truncated in the notebook preview.
+
 ## One ticket, two decisions
 
 Ticket `ST2023-009` describes a weak Wi-Fi signal near a router. The final prompt returned these fields alongside a draft reply.
